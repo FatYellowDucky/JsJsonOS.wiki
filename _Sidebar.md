@@ -1,4 +1,5 @@
 - next-update<br>
 - ram.read(vamadress)<br>
-read a V-A-M memory adress
+read a ram memory adress
+and return it
 - more convenient names for modules

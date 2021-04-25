@@ -1,5 +1,5 @@
 vam: variable access memory<br>
-- 1 vam.restart()
+- 1 vam.restart()<br>
 resets vam.json<br>
 to have no variables<br>
 in the vars and sys vars saved<br>

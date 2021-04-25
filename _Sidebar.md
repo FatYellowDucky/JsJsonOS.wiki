@@ -1,3 +1,3 @@
 - next-update<br>
-- vam.read(vamadress)
-read a memory adress
+- v_a_m.read(vamadress)<br>
+read a V-A-M memory adress

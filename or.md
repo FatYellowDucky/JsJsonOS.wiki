@@ -1,4 +1,4 @@
-or32 & 64 are the or statement from python but in javascript<br>
+this is the or32 & 64 statement<br>
 there are two or types 32 & 64<br>
 or32 gets two params con1 and con2<br>
 or64 gets four params con1 and con2 con3 and con4<br>

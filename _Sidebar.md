@@ -1,3 +1,4 @@
-- next-update<br>
-- ram.read(adress)<br>
-read a ram memory adress<br>
+- next-update
+- unknown<br>
+don't know what<br>
+i'm going to add
